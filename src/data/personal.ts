@@ -8,7 +8,9 @@ export const personal = {
   phone: "+91 9309744469",
   links: {
     linkedin: "https://www.linkedin.com/in/pranita-khot-179024221",
+    github: "https://github.com/panuK30",
   },
+  avatarPath: "/images/pranita.png",
   tagline:
     "Automation Test Engineer with 2+ years building scalable Playwright (JS/TS) frameworks for Banking and Finance domains. I pair hands-on API automation with AI tools — Claude, ChatGPT, and GitHub Copilot — to cut scripting time in half and accelerate defect triage.",
   about:

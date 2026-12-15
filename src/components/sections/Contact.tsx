@@ -52,6 +52,23 @@ export function Contact() {
             </a>
 
             <a
+              href={personal.links.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex cursor-pointer items-start gap-3 rounded-xl border border-border bg-card p-5 shadow-sm transition-colors hover:border-primary/40"
+            >
+              <ContactBrandIcon name="GitHub" />
+              <div>
+                <div className="font-heading text-sm font-semibold">
+                  GitHub
+                </div>
+                <div className="text-sm text-muted-foreground">
+                  {personal.links.github.replace("https://", "")}
+                </div>
+              </div>
+            </a>
+
+            <a
               href={`tel:${personal.phone.replace(/\s+/g, "")}`}
               className="group flex cursor-pointer items-start gap-3 rounded-xl border border-border bg-card p-5 shadow-sm transition-colors hover:border-primary/40"
             >

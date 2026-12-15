@@ -105,7 +105,7 @@ const personSchema = {
   email: `mailto:${personal.email}`,
   telephone: personal.phone,
   url: siteUrl,
-  sameAs: [personal.links.linkedin],
+  sameAs: [personal.links.linkedin, personal.links.github],
   address: {
     "@type": "PostalAddress",
     addressLocality: "Pune",

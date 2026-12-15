@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion, type Variants } from "framer-motion";
 import {
   ArrowDown,
@@ -58,6 +59,7 @@ export function Hero() {
       )}
 
       <div className="container-wide">
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-16">
         <motion.div
           initial="hidden"
           animate="show"
@@ -147,6 +149,29 @@ export function Hero() {
             />
           </motion.div>
         </motion.div>
+
+          <motion.div
+            initial={reduced ? undefined : { opacity: 0, scale: 0.92 }}
+            animate={reduced ? undefined : { opacity: 1, scale: 1 }}
+            transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
+            className="relative mx-auto lg:mx-0"
+          >
+            <div
+              aria-hidden
+              className="pointer-events-none absolute -inset-6 -z-10 rounded-full bg-gradient-to-br from-primary/40 via-primary/10 to-transparent blur-3xl"
+            />
+            <div className="relative h-56 w-56 overflow-hidden rounded-full border-2 border-primary/30 shadow-[0_0_60px_rgba(99,102,241,0.25)] sm:h-64 sm:w-64 lg:h-80 lg:w-80">
+              <Image
+                src={personal.avatarPath}
+                alt={`${personal.name} — portrait`}
+                fill
+                sizes="(min-width: 1024px) 320px, 256px"
+                priority
+                className="object-cover"
+              />
+            </div>
+          </motion.div>
+        </div>
       </div>
     </section>
   );
